@@ -1,16 +1,27 @@
-## Hi there 👋
+## ✨ Hi, I'm Nathalia Alves! 🎀
+**Robotics Teacher | Automation & AI Analyst in Training**
 
-<!--
-**DanielNathalia/DanielNathalia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional with experience in:
+* **Languages →** Python, C/C++, Java;
+* **Frameworks & Libs →** Pytorch, Hugging Face / LangChain, Ollama (Meta), Python Standard Libs, Java SE, JUnit, ESP32 Core ;
+* **Architectural Patterns →** Service Layer (Layered Architecture), Separation of Concerns (SoC), SOLID Principles;
+* **Relational Databases →** MySQL;
+* **Database Migrations →** Alembic;
+* **DevOps & Deploy →** Docker, Docker Compose, Containerized Environment Management;
+* **Security & Auth →** OAuth2/JWT (Password Hashing with Passlib/Bcrypt);
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Techs
+
+![Python](https://img.shields.io/badge/python-ff69b4?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/java-ff69b4?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/c++-ff69b4?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-ff69b4?style=for-the-badge&logo=mysql&logoColor=white)
+![JUnit5](https://img.shields.io/badge/JUnit5-ff69b4?style=for-the-badge&logo=junit5&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-ff69b4?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/git-ff69b4?style=for-the-badge&logo=git&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-ff69b4?style=for-the-badge&logo=ollama&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-ff69b4?style=for-the-badge&logo=Arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-ff69b4?style=for-the-badge&logo=espressif&logoColor=white)
+
+
