@@ -3,11 +3,11 @@
 
 Professional with experience in:
 * **Languages →** Python, C/C++, Java;
-* **Frameworks & Libs →** Pytorch, Hugging Face / LangChain, Ollama (Meta), Python Standard Libs, Java SE, JUnit, ESP32 Core ;
+* **Frameworks & Libs →** Pytorch, Hugging Face / LangChain, Ollama (Meta), Python Standard Libs, Java SE, Spring Boot, JUnit, ESP32 Core ;
 * **Architectural Patterns →** Service Layer (Layered Architecture), Separation of Concerns (SoC), SOLID Principles;
-* **Relational Databases →** MySQL;
+* **Relational Databases →** MySQL, PostgreSQL;
 * **Database Migrations →** Alembic;
-* **DevOps & Deploy →** Docker, Docker Compose, Containerized Environment Management;
+* **DevOps & Deploy →** Docker, Docker Compose, Render, Vercel;
 * **Security & Auth →** OAuth2/JWT (Password Hashing with Passlib/Bcrypt);
 
 
